@@ -1,0 +1,175 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #e6f106;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0b53c8;
+  padding: 10px 20px;
+  color: rgb(10, 230, 193);
+}
+
+.search {
+  width: 40%;
+  padding: 8px;
+  border: none;
+  border-radius: 4px;
+}
+
+.cart {
+  font-weight: bold;
+}
+
+/* HEADINGS */
+.heading {
+  text-align: center;
+  margin: 20px 0;
+}
+
+/* GRID */
+.container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  padding: 20px;
+}
+
+/* CARD (NEW COLOR - LIGHT BEIGE) */
+.card {
+  background: #fff4e6;   /* soft beige / cream color */
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* IMAGE */
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  background: white;
+  border-radius: 6px;
+}
+
+/* PRICE */
+.price {
+  color: #1b7f3a;
+  font-weight: bold;
+}
+
+/* BUTTON GROUP */
+.btn-group {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.btn-group button {
+  flex: 1;
+  padding: 7px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* BUY NOW */
+.btn-group button:first-child {
+  background: #ff5722;
+  color: white;
+}
+
+/* ADD TO CART */
+.cart-btn {
+  background: #ffb300;
+  color: white;
+}
+
+/* WISHLIST (COLORFUL RED GRADIENT) */
+.wishlist {
+  margin-top: 8px;
+  padding: 7px;
+  border: none;
+  background: linear-gradient(45deg, #d71511, #e90a5c);
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.wishlist:hover {
+  opacity: 0.85;
+  transform: scale(1.05);
+}
+
+.login-box {
+  width: 300px;
+  margin: 120px auto;
+  padding: 20px;
+  background: white;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.login-box input {
+  width: 90%;
+  padding: 8px;
+  margin: 8px 0;
+}
+
+.login-box button {
+  width: 100%;
+  padding: 8px;
+  background: #2874f0;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.login-btn {
+  color:white;
+  text-decoration: none;
+  font-weight: bold;
+  margin-left: 15px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.login-btn: hover {
+  opacity: 0.8;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .search {
+    width: 60%;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

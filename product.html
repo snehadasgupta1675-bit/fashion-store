@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fashion Store</title>
+  <link rel="stylesheet" href="design.css">
+</head>
+<body>
+
+<!-- 🔵 NAVBAR -->
+<header class="navbar">
+  <h2 class="logo">StyleZone</h2>
+  <a href="login.html" class="login-btn">👤 Login</a>
+  <input type="text" placeholder="Search products..." class="search">
+
+  <div class="cart">🛒 Cart (0)</div>
+</header>
+
+<!-- ================= DRESSES ================= -->
+<h1 class="heading">Fashion Dresses Collection</h1>
+
+<div class="container">
+
+  <div class="card">
+    <img src="https://i.pinimg.com/originals/9a/dd/10/9add10111dc249b5c1220ff8beaf1a8d.jpg">
+    <h3>Floral Dress</h3>
+    <p class="price">₹1,499</p>
+
+    <div class="btn-group">
+      <button onclick="buyNow()">Buy Now</button>
+      <button class="cart-btn" onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <button class="wishlist" onclick="toggleWishlist(this)">♡ Wishlist</button>
+  </div>
+
+  <div class="card">
+    <img src="https://lwtdress.com/cdn/shop/files/RedLaceOfftheShoulderLongPromDresses_OffShoulderRedFormalDresses_RedLaceEveningDressesWT1281_1024x1024.jpg">
+    <h3>Red Party Dress</h3>
+    <p class="price">₹2,299</p>
+
+    <div class="btn-group">
+      <button onclick="buyNow()">Buy Now</button>
+      <button class="cart-btn" onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <button class="wishlist" onclick="toggleWishlist(this)">♡ Wishlist</button>
+  </div>
+
+  <div class="card">
+    <img src="https://th.bing.com/th/id/R.cec47446ca82c50ad0a9c70455813531?rik=5PAlFJLS3owSxQ&riu=http%3a%2f%2fviviyshop.com%2fcdn%2fshop%2fproducts%2fg01.0015.jpg%3fv%3d1681487457&ehk=xl%2bdR%2fQlE6iDkHhIAzCOISlagbbwvdkR4WnbahVDmJM%3d&risl=&pid=ImgRaw&r=0">
+    <h3>Black Dress</h3>
+    <p class="price">₹1,999</p>
+
+    <div class="btn-group">
+      <button onclick="buyNow()">Buy Now</button>
+      <button class="cart-btn" onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <button class="wishlist" onclick="toggleWishlist(this)">♡ Wishlist</button>
+  </div>
+
+  <div class="card">
+    <img src="https://savedbythedress.com/cdn/shop/files/royal-blue-casual-short-dress_1400x.jpg">
+    <h3>Blue Dress</h3>
+    <p class="price">₹1,299</p>
+
+    <div class="btn-group">
+      <button onclick="buyNow()">Buy Now</button>
+      <button class="cart-btn" onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <button class="wishlist" onclick="toggleWishlist(this)">♡ Wishlist</button>
+  </div>
+
+</div>
+
+<!-- ================= SAREES ================= -->
+<h1 class="heading">Saree Collection</h1>
+
+<div class="container">
+
+  <div class="card">
+    <img src="https://i.pinimg.com/originals/cc/8b/20/cc8b20d84b8821a66058126b412dcf12.jpg">
+    <h3>Silk Saree</h3>
+    <p class="price">₹2,999</p>
+
+    <div class="btn-group">
+      <button onclick="buyNow()">Buy Now</button>
+      <button class="cart-btn" onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <button class="wishlist" onclick="toggleWishlist(this)">♡ Wishlist</button>
+  </div>
+
+  <div class="card">
+    <img src="https://i.etsystatic.com/19397312/r/il/d4ec51/2838254562/il_1140xN.2838254562_ey8v.jpg">
+    <h3>Cotton Saree</h3>
+    <p class="price">₹1,499</p>
+
+    <div class="btn-group">
+      <button onclick="buyNow()">Buy Now</button>
+      <button class="cart-btn" onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <button class="wishlist" onclick="toggleWishlist(this)">♡ Wishlist</button>
+  </div>
+
+  <div class="card">
+    <img src="https://th.bing.com/th/id/R.279bc18af377a8249497a2d967bbbb43?rik=Y4VUcw7B0%2fe8Bg&riu=http%3a%2f%2f3.bp.blogspot.com%2f-OkSE21lhOtU%2fTuiixU4VYFI%2fAAAAAAAAAoA%2f_t5l0mASyZQ%2fs1600%2fLatest%2bSaree%2bDesigns%2b%2525281%252529.jpg&ehk=LMdZ3Eo9lolD8z6DJt6a3cbB1WNFHUCohuQRM9T%2b5S8%3d&risl=&pid=ImgRaw&r=0">
+    <h3>Designer Saree</h3>
+    <p class="price">₹3,499</p>
+
+    <div class="btn-group">
+      <button onclick="buyNow()">Buy Now</button>
+      <button class="cart-btn" onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <button class="wishlist" onclick="toggleWishlist(this)">♡ Wishlist</button>
+  </div>
+
+  <div class="card">
+    <img src="https://www.samyakk.com/blog/wp-content/uploads/2024/01/Royal-Purple-Zari-Woven-Banarasi-Silk-Saree.jpg">
+    <h3>Banarasi Saree</h3>
+    <p class="price">₹4,999</p>
+
+    <div class="btn-group">
+      <button onclick="buyNow()">Buy Now</button>
+      <button class="cart-btn" onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <button class="wishlist" onclick="toggleWishlist(this)">♡ Wishlist</button>
+  </div>
+
+</div>
+
+<!-- ================= KURTIS ================= -->
+<h1 class="heading">Kurti Collection</h1>
+
+<div class="container">
+
+  <div class="card">
+    <img src="https://assets.myntassets.com/h_200,w_200,c_fill,g_auto/h_1440,q_75,w_1080/v1/assets/images/2024/AUGUST/21/pSnufUgD_022eda541c634eb69bb4ee9d7f93bebb.jpg">
+    <h3>Printed Kurti</h3>
+    <p class="price">₹899</p>
+
+    <div class="btn-group">
+      <button onclick="buyNow()">Buy Now</button>
+      <button class="cart-btn" onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <button class="wishlist" onclick="toggleWishlist(this)">♡ Wishlist</button>
+  </div>
+
+  <div class="card">
+    <img src="https://tse3.mm.bing.net/th/id/OIP.1sAqBKdKzxXV8kF8yFOlkgHaLH?r=0&rs=1&pid=ImgDetMain&o=7&rm=3">
+    <h3>Long Kurti</h3>
+    <p class="price">₹1,199</p>
+
+    <div class="btn-group">
+      <button onclick="buyNow()">Buy Now</button>
+      <button class="cart-btn" onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <button class="wishlist" onclick="toggleWishlist(this)">♡ Wishlist</button>
+  </div>
+
+  <div class="card">
+    <img src="https://i.etsystatic.com/22421837/r/il/870235/5018014549/il_1080xN.5018014549_g6u1.jpg">
+    <h3>Party Kurti</h3>
+    <p class="price">₹1,499</p>
+
+    <div class="btn-group">
+      <button onclick="buyNow()">Buy Now</button>
+      <button class="cart-btn" onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <button class="wishlist" onclick="toggleWishlist(this)">♡ Wishlist</button>
+  </div>
+
+  <div class="card">
+    <img src="https://www.fabfunda.com/product-img/heavy-rayon-floral-printed-ana-1712815572.jpeg">
+    <h3>Casual Kurti</h3>
+    <p class="price">₹799</p>
+
+    <div class="btn-group">
+      <button onclick="buyNow()">Buy Now</button>
+      <button class="cart-btn" onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <button class="wishlist" onclick="toggleWishlist(this)">♡ Wishlist</button>
+  </div>
+
+</div>
+<script src="main.js"></script>
+</body>
+</html>
+
+    
